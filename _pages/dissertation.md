@@ -87,7 +87,8 @@ horizontal: false
 
 </li>
 
-
+<br>
+  <div style="margin-top: 0.6em;"></div>
   <li>
     <strong>How Firms Prioritize the Diffusion of Environmental, Social, and Governance Norms in Supply Chains</strong>
   </li>
