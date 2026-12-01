@@ -52,14 +52,7 @@ horizontal: false
 </details>
 </li>
 
-<div style="margin-top: 0.6em;"></div>
 
-<li>
-<strong>Protectionism Reconsidered: Economic Insecurity and the Gender Gap in Trade Attitudes</strong>
-<details><summary>Abstract</summary>
-<p>Labor market institutions, especially discriminatory practices, shape how individuals form trade attitudes by structuring their exposure to wage and employment risks. However, existing studies emphasizing class, industry, firms, and occupation rarely consider discrimination as an institutional source of vulnerability. I argue that discriminatory labor-market practices create distinct economic risks for women. Women face not only the economic risks of trade liberalization but also discrimination that limits their access to trade’s benefits while elevating job-loss risk and slowing wage recovery. These gendered labor-market conditions activate gender identity, leading women to form trade attitudes based on both national and gender-group concerns. Men, who do not face gender-based disadvantages, rely primarily on national economic concerns. Evidence from a U.S. survey experiment shows that information emphasizing gender equality reduces women’s protectionism by strengthening an empowered gender identity, whereas information highlighting trade shocks increases protectionist attitudes across genders by heightening national economic concerns.</p>
-</details>
-</li>
 
 <div style="margin-top: 0.6em;"></div>
 
@@ -88,6 +81,14 @@ horizontal: false
 **Selected Working Papers** (draft available upon request):
 
 <ol>
+
+<li>
+<strong>Protectionism Reconsidered: Economic Insecurity and the Gender Gap in Trade Attitudes</strong>
+<details><summary>Abstract</summary>
+<p>Labor market institutions, especially discriminatory practices, shape how individuals form trade attitudes by structuring their exposure to wage and employment risks. However, existing studies emphasizing class, industry, firms, and occupation rarely consider discrimination as an institutional source of vulnerability. I argue that discriminatory labor-market practices create distinct economic risks for women. Women face not only the economic risks of trade liberalization but also discrimination that limits their access to trade’s benefits while elevating job-loss risk and slowing wage recovery. These gendered labor-market conditions activate gender identity, leading women to form trade attitudes based on both national and gender-group concerns. Men, who do not face gender-based disadvantages, rely primarily on national economic concerns. Evidence from a U.S. survey experiment shows that information emphasizing gender equality reduces women’s protectionism by strengthening an empowered gender identity, whereas information highlighting trade shocks increases protectionist attitudes across genders by heightening national economic concerns.</p>
+</details>
+</li>
+
 
   <li>
     <strong>How Firms Prioritize the Diffusion of Environmental, Social, and Governance Norms in Supply Chains</strong>
