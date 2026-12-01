@@ -65,15 +65,18 @@ horizontal: false
 
  <li>
     <strong>Credibility by Association: How Leadership Nationality Shapes Legitimacy in Multilateral Institutions </strong> (with <a href="https://sppga.ubc.ca/profile/soo-yeon-kim/">Soo Yeon Kim</a>)
-
+<details><summary>Abstract</summary>
+<p>Existing studies explain international organizations' legitimacy through institutional design, transparency, and performance. Most citizens know little about these organizations' operations, while rising powers often struggle to translate growing material influence into public confidence in institutions they lead. We argue that, under such environments, leadership nationality provides a visible cue, shaping inferences about whose interests an institution serves and whether it is capable of delivering. We test this argument in a pre-registered survey experiment in the Philippines (N = 3,000) that varies institutional identity (AIIB versus World Bank) and whether the president's nationality is made explicit. Identifying the AIIB president as Chinese reduces confidence in the institution, perceived project effectiveness, and perceived institutional capacity. By contrast, identifying the World Bank president as American produces smaller effects, with the two cues differing significantly only in their effects on perceived capacity. Neither cue increases concerns about debt burdens or policy conditionality, suggesting leadership nationality primarily shapes perceptions of competence rather than concerns about political influence. The paper shows leadership nationality can shape institutional legitimacy even when formal features remain unchanged, but its effects depend on what publics already know and believe about the state associated with the institution.</p>
+</details>
  </li>
 
-   <br>
 <div style="margin-top: 0.6em;"></div>
 
  <li>
     <strong>Welcome Goods, Unwelcome Workers: Regional Factor Abundance and the Globalization Backlash in Southern Africa </strong> (with <a href="https://polisci.osu.edu/people/brooks.317">Sarah Brooks</a>)
-
+<details><summary>Abstract</summary>
+<p>Canonical trade models predict that labor-abundant developing countries should support globalization. This stylized model obscures variation within the Global South, however, such as differences between middle-income democracies and their poorer neighbors, as well as potentially divergent preferences across trade and migration. We present a regional Stolper–Samuelson framework in which preferences depend on relative regional, not global, factor endowments, specifically in labor, driving opposition to openness among the most insecure workers. Countries like South Africa are labor-abundant globally but capital-abundant regionally, and thus should support trade openness while opposing low-skilled migration from poorer neighbors. Afrobarometer data from 39 countries (2016--2025) confirm this pattern: Regional, not global, factor abundance predicts migration backlash net of receiver status, while support for trade openness remains near-universal. Pre-registered conjoint experiments in South Africa and Zimbabwe test the hypothesized mechanism. South Africans oppose immigrants from Zimbabwe, particularly low-skilled migrants, and this penalty intensifies with economic insecurity. In Zimbabwe, by contrast, we find no comparable pattern. Trade preferences in neither country vary systematically with economic insecurity. Goods and labor markets thus operate at different scales: regional relative abundance shapes the backlash to migration, but not to trade in developing countries.</p>
+</details>
  </li>
  
 
@@ -101,10 +104,6 @@ horizontal: false
   <li>
     <strong>Chains of Lobbying: How Supplier Misconduct and Regulatory Risk Shape Corporate Trade Politics</strong> (with Hyunjoo Oh)
   </li>
-
-
-
-
 
 <br>
 
